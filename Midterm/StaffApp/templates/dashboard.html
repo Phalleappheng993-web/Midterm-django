@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="text-center mb-4">Control Panel</h2>
+<div class="row text-center">
+    <div class="col-md-6">
+        <div class="card border-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title text-primary">Staff Management</h5>
+                <p class="card-text">Manage all internal employees.</p>
+                <a href="{% url 'staff_list' %}" class="btn btn-outline-primary">Go to StaffApp</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card border-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title text-success">Customer Management</h5>
+                <p class="card-text">Manage client information.</p>
+                <a href="{% url 'customer_list' %}" class="btn btn-outline-success">Go to CustomerApp</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
